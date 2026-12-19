@@ -1,0 +1,14 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore raw EEG dataset
+data/*.csv
+data/*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
